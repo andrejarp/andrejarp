@@ -24,7 +24,7 @@ Preços de combustíveis no Brasil, de ponta a ponta, com dados públicos da ANP
 
 **Engenharia:** ingestão automatizada, limpeza com testes em pytest, modelo estrela no PostgreSQL e 14 notebooks de análise.
 
-![Geografia de preços e paridade do etanol](https://raw.githubusercontent.com/andrejarp/combustiveis-brasil/main/docs/imagens/powerbi_pagina2_geografia.png)
+![Mercado: prêmio de bandeira, concentração e dispersão de preços](https://raw.githubusercontent.com/andrejarp/combustiveis-brasil/main/docs/imagens/powerbi_pagina5_mercado.png)
 
 ## Stack
 
