@@ -15,11 +15,11 @@
 
 ## Projeto em destaque: [combustiveis-brasil](https://github.com/andrejarp/combustiveis-brasil)
 
-Preços de combustíveis no Brasil, de ponta a ponta, com dados públicos da ANP e do IBGE: cerca de 2,76 milhões de registros, de jan/2023 a mai/2026.
+Preços de combustíveis no Brasil, de ponta a ponta, com dados públicos da ANP e do IBGE: cerca de 3,33 milhões de registros, de jan/2023 a nov/2026.
 
 | Pergunta | Método |
 |---|---|
-| Que perfis de mercado existem entre os municípios? | KMeans e PCA, com escolha de k por silhouette (3 grupos, separação fraca) |
+| Que perfis de mercado existem entre os municípios? | KMeans e PCA, com avaliação por silhouette (3 grupos, separação fraca) |
 | Onde o mercado é concentrado? | Índice HHI por município |
 | Quando o etanol compensa? | Paridade semanal com a gasolina, por estado |
 | Dá para prever o preço da semana seguinte? | Gradient boosting, teste separado por data e comparado a um modelo ingênuo |
