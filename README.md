@@ -1,25 +1,40 @@
-# André · Dados aplicados à logística
+# André Ramos · Ciência de Dados
 
-Trabalho com operações de logística e transporte e uso dados e automação para resolver problemas desse dia a dia.
+**Analista de Dados Sênior** com foco em ciência de dados. Trabalho do dado bruto à decisão: coleta, tratamento, modelagem, análise, machine learning e visualização.
 
-## Projeto em destaque
+## O que eu faço
 
-### [combustiveis-brasil](https://github.com/andrejarp/combustiveis-brasil)
+| Frente | Na prática |
+|---|---|
+| Ciência de dados | Análise exploratória, clusterização, redução de dimensionalidade e previsão |
+| Engenharia de dados | Pipelines em Python, modelo estrela e carga sem duplicação no PostgreSQL |
+| BI e visualização | Dashboards em Power BI e Qlik Cloud |
+| Automação | Coleta de dados e rotinas com Python, Playwright, Selenium e VBA |
 
-Pipeline completo sobre preços de combustíveis no Brasil, com dados públicos da ANP e do IBGE.
+## Projeto em destaque: [combustiveis-brasil](https://github.com/andrejarp/combustiveis-brasil)
 
-- Cerca de 2,76 milhões de registros (jan/2023 a mai/2026) em modelo estrela no PostgreSQL
-- Limpeza testada com pytest, que acusa produto desconhecido ou mudança de colunas
-- 14 notebooks com análises, clusterização de municípios e previsão de preço
-- Dashboard em Power BI
+Preços de combustíveis no Brasil, de ponta a ponta, com dados públicos da ANP e do IBGE: cerca de 2,76 milhões de registros, de jan/2023 a mai/2026.
 
-![Dashboard](https://raw.githubusercontent.com/andrejarp/combustiveis-brasil/main/docs/imagens/powerbi_pagina1_visao_geral.png)
+| Pergunta | Método |
+|---|---|
+| Que perfis de mercado existem entre os municípios? | KMeans e PCA, com escolha de k por silhouette (3 grupos, separação fraca) |
+| Onde o mercado é concentrado? | Índice HHI por município |
+| Quando o etanol compensa? | Paridade semanal com a gasolina, por estado |
+| Dá para prever o preço da semana seguinte? | Gradient boosting, teste separado por data e comparado a um modelo ingênuo |
 
-## Ferramentas
+**Engenharia:** ingestão automatizada, limpeza com testes em pytest, modelo estrela no PostgreSQL e 14 notebooks de análise.
 
-**Dados:** Python · pandas · SQL · PostgreSQL · scikit-learn · Power BI<br>
-**Automação:** Selenium · Playwright · VBA · PowerShell
+![Geografia de preços e paridade do etanol](https://raw.githubusercontent.com/andrejarp/combustiveis-brasil/main/docs/imagens/powerbi_pagina2_geografia.png)
+
+## Stack
+
+| Área | Ferramentas |
+|---|---|
+| Linguagens | Python, SQL, VBA, PowerShell |
+| Análise e machine learning | pandas, scikit-learn, Jupyter |
+| Dados e BI | PostgreSQL, Power BI, Qlik Cloud |
+| Automação | Playwright, Selenium |
 
 ## Como eu trabalho
 
-Valido com dado real e documento as limitações, inclusive quando o resultado é fraco.
+Começo pela pergunta de negócio, valido com dado real, comparo o modelo com uma referência simples e declaro as limitações.
