@@ -2,6 +2,8 @@
 
 **Analista de Dados Sênior** com foco em ciência de dados. Trabalho do dado bruto à decisão: coleta, tratamento, modelagem, análise, machine learning e visualização.
 
+[LinkedIn](https://www.linkedin.com/in/jos%C3%A9-andr%C3%A9-ramos-b25981222/) · [Portfólio](https://andrejarp.github.io/)
+
 ## O que eu faço
 
 | Frente | Na prática |
