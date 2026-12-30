@@ -15,7 +15,7 @@
 
 ## Projeto em destaque: [combustiveis-brasil](https://github.com/andrejarp/combustiveis-brasil)
 
-Preços de combustíveis no Brasil, de ponta a ponta, com dados públicos da ANP e do IBGE: cerca de 3,33 milhões de registros, de jan/2023 a nov/2026.
+Preços de combustíveis no Brasil, de ponta a ponta, com dados públicos da ANP e do IBGE: cerca de 3,33 milhões de registros, de jan/2023 a nov/2026. [Abrir o painel interativo](https://andrejarp.github.io/combustiveis-brasil/docs/painel/).
 
 | Pergunta | Método |
 |---|---|
