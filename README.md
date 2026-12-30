@@ -1,4 +1,4 @@
-# André Ramos · Ciência de Dados
+# José André Ramos · Ciência de Dados
 
 **Analista de Dados Sênior** com foco em ciência de dados. Trabalho do dado bruto à decisão: coleta, tratamento, modelagem, análise, machine learning e visualização.
 
